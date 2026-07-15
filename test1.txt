@@ -1,0 +1,10 @@
+ Volume in drive C has no label.
+ Volume Serial Number is 9240-7D7F
+
+ Directory of C:\Users\rw\Desktop\GitPract
+
+07/15/2026  01:56 PM    <DIR>          .
+07/15/2026  01:51 PM    <DIR>          ..
+07/15/2026  01:57 PM                 0 test1.txt
+               1 File(s)              0 bytes
+               2 Dir(s)  59,767,148,544 bytes free
